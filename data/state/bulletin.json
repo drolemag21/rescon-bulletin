@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-11-28T14:41:00Z",
+  "last_update": "2026-11-29T02:41:00Z",
   "daily": {
-    "summary": "A quiet holiday weekend, with no new items since the last update. The main development in the window remains Reuters' report that the US Air Force's Cloud One platform was breached through an unidentified software flaw; the Air Force has not publicly commented and the attackers are not identified. CISA's confirmation of exploited GeoServer and Drupal core flaws also falls in this window."
+    "summary": "No new items in the last 24 hours, a quiet US holiday weekend with no new advisories or KEV additions since Friday. The most recent entry, Reuters' report of a breach of the US Air Force's Cloud One platform, has no public update; the Air Force has not commented and the attackers are unidentified."
   },
   "weekly": {
-    "summary": "AI-assisted intrusion remains the week's main theme. The FBI, UK NCSC, Italian and Swiss agencies, Microsoft, Google and Unit 42 describe agentic attack frameworks in real operations, and Microsoft ties ARTEX to Chinese and North Korean state groups. Energy operators feature prominently, with Equinor, Skagerak Energi and KEPCO incidents confirmed by primary sources, and attacks on up to 50 tankers are under US scrutiny. A run of US federal breaches now reportedly includes the Air Force's Cloud One platform alongside the FBI, CIA/ODNI and FinCEN; none is publicly attributed or linked to the others."
+    "summary": "AI-assisted intrusion remains the week's main theme. The FBI, UK NCSC, Italian and Swiss agencies, Microsoft, Google and Unit 42 describe agentic attack frameworks in real operations, and Microsoft ties ARTEX to Chinese and North Korean state groups. Energy operators feature prominently, with Equinor, Skagerak Energi and KEPCO incidents confirmed by primary sources, and attacks on up to 50 tankers are under US scrutiny. A run of US federal breaches reportedly includes the Air Force's Cloud One platform alongside the FBI, CIA/ODNI and FinCEN; none is publicly attributed or linked to the others."
   }
 }
