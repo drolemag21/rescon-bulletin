@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-11-29T02:41:00Z",
+  "last_update": "2026-11-29T14:44:00Z",
   "daily": {
-    "summary": "No new items in the last 24 hours, a quiet US holiday weekend with no new advisories or KEV additions since Friday. The most recent entry, Reuters' report of a breach of the US Air Force's Cloud One platform, has no public update; the Air Force has not commented and the attackers are unidentified."
+    "summary": "No new items in the last 24 hours, with no new advisories or KEV additions over the US holiday weekend. The one update is to the US Air Force Cloud One breach: an Associated Press source describes it as minor, says no mission-critical or classified systems were affected and the threat has been mitigated. It remains unattributed, and the Air Force has not commented."
   },
   "weekly": {
     "summary": "AI-assisted intrusion remains the week's main theme. The FBI, UK NCSC, Italian and Swiss agencies, Microsoft, Google and Unit 42 describe agentic attack frameworks in real operations, and Microsoft ties ARTEX to Chinese and North Korean state groups. Energy operators feature prominently, with Equinor, Skagerak Energi and KEPCO incidents confirmed by primary sources, and attacks on up to 50 tankers are under US scrutiny. A run of US federal breaches reportedly includes the Air Force's Cloud One platform alongside the FBI, CIA/ODNI and FinCEN; none is publicly attributed or linked to the others."
