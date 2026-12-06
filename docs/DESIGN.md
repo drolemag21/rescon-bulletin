@@ -32,7 +32,7 @@ Everything here is aggregated public reporting (OSINT). **It is not intelligence
 
 RESCON shows how intensively RESCON is researching. **It is not a threat level.** Every page and bulletin that shows the level also shows its legend. It counts down like DEFCON. **Only the maintainer sets the level.**
 
-| Level | Name | What a run does | Default interval during a timed window |
+| Level | Name | What a run does | Default interval |
 |---|---|---|---|
 | 5 | Standby | No active research. Updates happen only on specific request. | No runs |
 | 4 | Routine | One sweep of core sources: official advisories, major outlets, key vendors. | Every 12h |
@@ -43,7 +43,7 @@ RESCON shows how intensively RESCON is researching. **It is not a threat level.*
 The minimum interval is 1h, which is the scheduler's floor. The maintainer can override any interval in the command.
 
 ### Level changes
-- **Untimed** (`RESCON 3`): one run at that depth. The level stays on display until the maintainer changes it.
+- **Untimed** (`RESCON 3`): a run now, then repeated runs at the level's default interval until the maintainer changes the level. RESCON 5 has no scheduled runs.
 - **Timed** (`RESCON 2 for 12h`, optionally `every 1h`): repeated runs at the interval until the window expires.
 - **Expiry:** each timed level remembers the level that came before it. When a window expires, the level returns to the most recent earlier level whose window hasn't also expired. That makes the levels a stack, and expired entries are skipped. An untimed level is the bottom of the stack and never expires.
 - Each change and each expiry is announced in the bulletin update line, e.g. `⏱️ RESCON 4 window ended → returning to RESCON 2 (expires <t:…>)`.
@@ -199,7 +199,7 @@ The bot is a dedicated `RESCON` bot. Its token is stored as a secret in the sess
 9. **Save state:** message IDs, the handled OSINT submissions, and the level stack.
 
 ### Scheduling
-Timed windows and the weekly source report use scheduled tasks. Sessions that a scheduled task starts on its own get no repository, so each task wakes one long-lived **dispatcher** session, which starts a **fresh session** with the repo for each run or report, archives finished ones after a day, and flags a previous run that failed. Every run therefore starts with a clean context. A timed window is scheduled as a set of **one-shot firings** created when the window starts (one per interval, plus a stand-down firing just after expiry), because a one-shot switches itself off after firing and unattended runs aren't permitted to delete tasks. The stand-down run restores the previous level and announces it; runs never touch scheduled tasks. Cancelling or replacing a window is done in a maintainer session, which deletes the pending firings. The expiry check at the start of every run is a backstop in case a firing is missed.
+Untimed levels, timed windows and the weekly source report use scheduled tasks. Sessions that a scheduled task starts on its own get no repository, so each task wakes one long-lived **dispatcher** session, which starts a **fresh session** with the repo for each run or report, archives finished ones after a day, and flags a previous run that failed. Every run therefore starts with a clean context. A timed window is scheduled as a set of **one-shot firings** created when the window starts (one per interval, plus a stand-down firing just after expiry), because a one-shot switches itself off after firing and unattended runs aren't permitted to delete tasks. The stand-down run restores the previous level and announces it; runs never touch scheduled tasks. An untimed level 1–4 is scheduled as one **recurring task** at its interval, created or replaced by the maintainer session that sets the level and deleted for RESCON 5. It keeps firing underneath timed windows; while a window is active the dispatcher skips its firings instead of starting a run. Cancelling or replacing a window is done in a maintainer session, which deletes the pending firings. The expiry check at the start of every run is a backstop in case a firing is missed.
 
 ### Usage log
 Each run appends one line to `usage/runs.jsonl` (public in the repo, not shown on the site; the maintainer may move it later): model, effort level, RESCON level, trigger, duration, searches, fetches, sub-agents, results, and the run's token and estimated-cost usage. Usage is only published when a session's turn ends, after the run has committed, so each row is recorded as pending and the next run fills it in from that session's usage. Costs include each session's fixed overhead (tools, system prompt, instructions; about 87k tokens re-read on every model call), because that is what a run really costs. `Usage report` summarizes per level and per model/effort, with daily totals and a weekly projection. `cost_usd` is an API-price estimate; plan limits are shown under claude.ai → Settings → Usage.

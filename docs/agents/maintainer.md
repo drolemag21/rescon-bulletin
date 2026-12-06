@@ -22,7 +22,7 @@ Check `docs/INBOX.md` and mention how many open items there are (don't list them
 
 | Command | How |
 |---|---|
-| `RESCON n` / `RESCON n for D [every I]` | Change `data/state/rescon.json` and the one-shot firings as in `reference.md` ("RESCON state", "Scheduled tasks"), then do one run (`run.md`). Report the firing times in UTC and the maintainer's local time. |
+| `RESCON n [every I]` / `RESCON n for D [every I]` | Change `data/state/rescon.json`, the recurring task and the one-shot firings as in `reference.md` ("RESCON state", "Scheduled tasks"), then do one run (`run.md`). Report the firing times in UTC and the maintainer's local time. |
 | `What's the current RESCON?` | Read `data/state/rescon.json`: level, expiry, stack. |
 | `Update the bulletin` | One run at the current level (`run.md`). |
 | `Post these: <links>` | A run limited to those items: check and label them like any other, then publish (`run.md` steps 5–12). |
@@ -39,14 +39,14 @@ Check `docs/INBOX.md` and mention how many open items there are (don't list them
 
 ## New dispatcher
 
-Swaps in a fresh dispatcher session if the current one is gone or has grown large. Check its `context_usage` now and then; rotate it once it passes about 300k tokens.
+Swaps in a fresh dispatcher session if the current one is gone or has grown large. Rotate it once it passes about 200k tokens: each firing adds roughly 40k, and with hours between firings the prompt cache has expired, so every wake-up re-writes the whole context and gets more expensive. Runs add an inbox item when it crosses 200k (`run.md` step 13).
 
 1. Don't do it within 10 minutes of a task firing.
-2. `create_session` with `https://github.com/drolemag21/rescon-bulletin` as `source_url`, title "RESCON dispatcher (scheduled tasks)", tags `["rescon:dispatcher"]`, and a setup-check prompt (on `main`; `list_sessions`/`create_session`/`archive_session` available; no run). Read the result with `list_events`; if it fails, stop.
+2. `create_session` with `https://github.com/drolemag21/rescon-bulletin` as `source_url`, title "RESCON dispatcher (scheduled tasks)", tags `["rescon:dispatcher"]`, and a setup-check prompt (run `git checkout -q main && git pull -q`, since new sessions start on a detached HEAD; confirm `list_sessions`/`create_session`/`archive_session` are available; no run). Read the result with `list_events`; if it fails, stop.
 3. `list_triggers`, then delete each RESCON task (the weekly report and any pending `RESCON scheduled run · …` one-shots) and create it again with the same name and cron or `run_once_at`, the canonical prompt (`reference.md`), and `persistent_session_id` = the new session.
 4. Remove the `rescon:dispatcher` tag from the old dispatcher (`set_session_tags`), so only the new one recognises itself. No file changes: sessions identify the dispatcher by tag.
 5. Optionally `fire_trigger` a pending one-shot (or create a one-shot a few minutes out) to confirm the new dispatcher works. Then `archive_session` the old dispatcher. Report the new session id and task ids, and remind the maintainer to add the new dispatcher to their "RESCON activities" section (sessions can't be moved into sections from here).
 
 ## Pending decisions
 
-- **Dispatcher growth:** measured ~20–25k tokens per firing before the 2026-11-19 trim (notification text, file reads, full session listings). Check after a week whether the leaner `dispatcher.md` brings that down.
+- **Dispatcher growth:** answered 2026-11-27: the leaner `dispatcher.md` did not stop it. The first dispatcher reached 542k tokens and cost about $2.50 per firing by 26 Nov, more than the runs it started. Rotation at ~200k, flagged by runs, is the control (decision 0015).
