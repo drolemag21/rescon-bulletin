@@ -14,7 +14,7 @@ guidance: { name: "CISA: Defending Against Malicious Use of Agentic Offensive Fr
 submitted_by: rescon
 significant: true
 correction: null
-discord_thread_id: null
+discord_thread_id: "1579180001339637791"
 ---
 What
 : CISA warned on November 30 that it has responded to numerous incidents involving AI agent attack frameworks. They hit federal civilian agencies, state and local governments and critical infrastructure. Canada's Cyber Centre contributed to the alert.

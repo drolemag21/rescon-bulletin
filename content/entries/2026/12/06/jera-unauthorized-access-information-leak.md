@@ -14,7 +14,7 @@ sources:
 submitted_by: rescon
 significant: true
 correction: null
-discord_thread_id: null
+discord_thread_id: "1579180003134931025"
 ---
 What
 : JERA, Japan's largest power generation company, confirmed unauthorized access to a system it uses around 23:00 on November 28. It says 428 items of its information leaked.
