@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-11-29T14:44:00Z",
+  "last_update": "2026-12-06T16:56:00Z",
   "daily": {
-    "summary": "No new items in the last 24 hours, with no new advisories or KEV additions over the US holiday weekend. The one update is to the US Air Force Cloud One breach: an Associated Press source describes it as minor, says no mission-critical or classified systems were affected and the threat has been mitigated. It remains unattributed, and the Air Force has not commented."
+    "summary": "This update covers the week since November 29, when scheduled runs paused. CISA says it has responded to numerous incidents in which attackers used AI agent frameworks against federal agencies, state governments and critical infrastructure. Japan's largest power generator JERA and the Port of Rotterdam confirmed intrusions without operational impact, and Canada says data was stolen from government networks. The NSA urged faster post-quantum migration after AI-driven cryptography research."
   },
   "weekly": {
-    "summary": "AI-assisted intrusion remains the week's main theme. The FBI, UK NCSC, Italian and Swiss agencies, Microsoft, Google and Unit 42 describe agentic attack frameworks in real operations, and Microsoft ties ARTEX to Chinese and North Korean state groups. Energy operators feature prominently, with Equinor, Skagerak Energi and KEPCO incidents confirmed by primary sources, and attacks on up to 50 tankers are under US scrutiny. A run of US federal breaches reportedly includes the Air Force's Cloud One platform alongside the FBI, CIA/ODNI and FinCEN; none is publicly attributed or linked to the others."
+    "summary": "AI-assisted intrusion remains the dominant theme, now confirmed by CISA's own incident response across US federal, state and critical infrastructure networks. Confirmed intrusions hit allied infrastructure operators, including JERA in Japan and the Port of Rotterdam, while Canada, Poland and Texas reported attacks on public bodies. Unit 42 describes CyberAv3ngers moving from defacements to tampering with control logic at US water and UK energy sites. Exploited flaws in Azure API Management, PingIDM, Acronis and Veeam add to patching pressure, alongside new post-quantum migration guidance from the NSA and UK NCSC."
   }
 }
