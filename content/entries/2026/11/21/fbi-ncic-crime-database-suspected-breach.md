@@ -1,7 +1,7 @@
 ---
 title: "FBI reportedly investigating a breach of its national crime database"
 date: 2026-11-21T17:19:00Z
-lastmod: 2026-11-25T02:44:00Z
+lastmod: 2026-12-11T05:27:00Z
 label: reported
 label_history:
   - { at: 2026-11-21T17:19:00Z, label: reported }
@@ -13,16 +13,17 @@ sources:
   - { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/", tier: "3" }
   - { name: "The Record", url: "https://therecord.media/fbi-cyberattack-data-breach", tier: "3" }
   - { name: "CyberScoop", url: "https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/", tier: "3" }
+  - { name: "The Record (Raskin letter)", url: "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches", tier: "3" }
 submitted_by: rescon
 significant: false
 correction: null
 discord_thread_id: null
 ---
 What
-: CNN reported on November 20 that the FBI is investigating an apparent breach of the National Crime Information Center, citing two people briefed on it. Police use NCIC for warrants, stolen property and background checks.
+: The FBI is investigating an apparent November breach of the National Crime Information Center, first reported by CNN on November 20. Police use NCIC for warrants and background checks.
 
 Who
-: Unknown. No link to the earlier ShinyHunters breach has been reported.
+: Not officially attributed. The Record reports officials believe Chinese state hackers were behind it.
 
 Status
-: On November 24 FBI Director Kash Patel said an investigation is active, working with other agencies. He would not say who was behind it or what was taken. Sources told CNN and AP the attack happened on November 19.
+: Director Kash Patel confirmed an active investigation but gave no details. On December 9 Rep. Jamie Raskin accused him of limiting disclosures and asked him to testify.

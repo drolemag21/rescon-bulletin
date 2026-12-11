@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-06T16:56:00Z",
+  "last_update": "2026-12-11T05:27:00Z",
   "daily": {
-    "summary": "This update covers the week since November 29, when scheduled runs paused. CISA says it has responded to numerous incidents in which attackers used AI agent frameworks against federal agencies, state governments and critical infrastructure. Japan's largest power generator JERA and the Port of Rotterdam confirmed intrusions without operational impact, and Canada says data was stolen from government networks. The NSA urged faster post-quantum migration after AI-driven cryptography research."
+    "summary": "Microsoft web servers are the main concern: CISA, the UK NCSC and Canada issued alerts on NemesIIS, an ASP.NET flaw exploited within hours of its patch, and Microsoft shipped an emergency fix for a second exploited IIS bug. Attacks on unemployment systems in at least 17 US states took several portals offline. Dragos named TurnTag, new ICS malware used against US water utility controllers in July, and CISA flagged exploited flaws in Cisco, Fortinet, Palo Alto Networks and F5 products."
   },
   "weekly": {
-    "summary": "AI-assisted intrusion remains the dominant theme, now confirmed by CISA's own incident response across US federal, state and critical infrastructure networks. Confirmed intrusions hit allied infrastructure operators, including JERA in Japan and the Port of Rotterdam, while Canada, Poland and Texas reported attacks on public bodies. Unit 42 describes CyberAv3ngers moving from defacements to tampering with control logic at US water and UK energy sites. Exploited flaws in Azure API Management, PingIDM, Acronis and Veeam add to patching pressure, alongside new post-quantum migration guidance from the NSA and UK NCSC."
+    "summary": "Exploited vulnerabilities in widely used infrastructure dominated the week, led by the NemesIIS ASP.NET flaw and a run of exploited network and email security products. Disruptive incidents hit US state unemployment systems, Munich Re, a Paris clinic, AGCO's farm technology unit and Woolworths' online platforms, while Australia Post and HashiCorp disclosed breaches. Dragos's TurnTag report adds detail to July's attacks on US water utilities, and the FBI told Congress its September breach exposed at least 100,000 people."
   }
 }
