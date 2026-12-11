@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-11T05:27:00Z",
+  "last_update": "2026-12-11T12:27:00Z",
   "daily": {
-    "summary": "Microsoft web servers are the main concern: CISA, the UK NCSC and Canada issued alerts on NemesIIS, an ASP.NET flaw exploited within hours of its patch, and Microsoft shipped an emergency fix for a second exploited IIS bug. Attacks on unemployment systems in at least 17 US states took several portals offline. Dragos named TurnTag, new ICS malware used against US water utility controllers in July, and CISA flagged exploited flaws in Cisco, Fortinet, Palo Alto Networks and F5 products."
+    "summary": "Exploited Microsoft IIS and ASP.NET flaws, led by NemesIIS, remain the main concern, with alerts from CISA, the UK NCSC and Canada. Government systems were hit on several fronts: a cyberattack took Czech national services offline, NBC reported a breach of two US Cyber Command networks, and attacks disrupted unemployment portals in at least 17 US states. Google detailed PLUME CASTLE, a suspected China-nexus espionage cluster that hid in NetScaler appliances at telecom and aerospace firms in North America and Europe."
   },
   "weekly": {
-    "summary": "Exploited vulnerabilities in widely used infrastructure dominated the week, led by the NemesIIS ASP.NET flaw and a run of exploited network and email security products. Disruptive incidents hit US state unemployment systems, Munich Re, a Paris clinic, AGCO's farm technology unit and Woolworths' online platforms, while Australia Post and HashiCorp disclosed breaches. Dragos's TurnTag report adds detail to July's attacks on US water utilities, and the FBI told Congress its September breach exposed at least 100,000 people."
+    "summary": "Exploited vulnerabilities in widely used infrastructure dominated the week, led by the NemesIIS ASP.NET flaw and a run of exploited network and email security products. Government systems were a recurring target, including US state unemployment portals, the State Department's overseas payment system, US Cyber Command networks and the Czech Interior Ministry. Disruptive incidents also hit Munich Re, a Paris clinic, AGCO and Woolworths. Dragos's TurnTag report and Google's PLUME CASTLE disclosure add detail on ICS attacks and Chinese espionage against telecom and aerospace."
   }
 }
