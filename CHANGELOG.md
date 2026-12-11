@@ -6,6 +6,10 @@ System changes only: instructions, specs, scripts, templates, workflows and poli
 
 _Nothing yet._
 
+## 2026-12-11
+
+- Untimed RESCON 1–4 now repeat at their default interval through one recurring task (`RESCON recurring run`) until the level changes; RESCON 5 has no scheduled runs. The dispatcher skips the recurring firing during timed windows. Dispatcher rotation threshold lowered to ~200k tokens, with runs flagging it in the inbox; new dispatchers switch to `main` in their setup check (#9, decision 0015).
+
 ## 2026-11-21
 
 - Sources: CNN and Politico added as tier 3 sources, hosts allowlisted. Politico pages are behind a Cloudflare bot challenge, so runs can't read them yet (#8).

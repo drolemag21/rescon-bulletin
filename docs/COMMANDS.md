@@ -4,7 +4,7 @@
 
 RESCON (Research Condition) shows research **intensity**. It is **not a threat level**. Only the maintainer sets it.
 
-| Level | Name | What a run does | Default interval when timed |
+| Level | Name | What a run does | Default interval |
 |---|---|---|---|
 | **5** | Standby | No active research. Updates happen only on specific request. | No runs |
 | **4** | Routine | One sweep of core sources: official advisories, major outlets, key vendors. | Every 12h |
@@ -19,10 +19,11 @@ Given to RESCON in a Claude Code session, in plain words. Exact wording isn't re
 ### Research level
 | Command | Effect |
 |---|---|
-| `RESCON 3` | One run at that depth. The level stays on display until changed. |
+| `RESCON 3` | A run now, then runs at the default interval until you change the level. |
+| `RESCON 3 every 4h` | The same, with your own interval (1h minimum). |
 | `RESCON 2 for 12h` | Runs at the default interval until the window ends, then returns to the previous level. |
 | `RESCON 1 for 6h every 1h` | Overrides the interval (1h minimum). |
-| `RESCON 5` | Stand down. Cancels any timed runs. |
+| `RESCON 5` | Stand down. Cancels all scheduled runs. |
 | `What's the current RESCON?` | Shows the level, its expiry, and the levels stacked behind it. |
 
 ### Updates

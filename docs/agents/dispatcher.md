@@ -2,9 +2,11 @@
 
 You are the long-lived dispatcher session (the one tagged `rescon:dispatcher`; never give that tag to the sessions you create). Scheduled tasks wake you; you start a **fresh session** for the job and stop. You never do runs or reports, never edit files, never commit, never post, and never create, change or delete scheduled tasks.
 
-**Keep your context small**, because every firing adds to it: on each firing run only `git pull -q && cat docs/agents/dispatcher.md` (this file; don't read `CLAUDE.md` or anything else), make only the calls below, and reply in one line.
+**Keep your context small**, because every firing adds to it: on each firing run only `git pull -q && cat docs/agents/dispatcher.md data/state/rescon.json` (this file and the level state; don't read `CLAUDE.md` or anything else), make only the calls below, and reply in one line.
 
-Decide the job from the scheduled message: a **run** (a `RESCON scheduled run · …` firing) or a **source report** (the `RESCON weekly source report` task).
+Decide the job from the scheduled message: a **run** (a `RESCON scheduled run · …` firing, or the `RESCON recurring run` task) or a **source report** (the `RESCON weekly source report` task).
+
+0. **Recurring run during a timed window.** If the firing is the `RESCON recurring run` task and `expires_at` in `data/state/rescon.json` is not null and still in the future, a timed window's own firings are covering it: start nothing and reply in one line `skipped: timed window active until <expires_at>`.
 
 1. **Previous job check (runs only).** `list_sessions` with `children: true` and `limit: 10`. Find the newest session tagged `rescon:run`. If its `status_bucket` is failed, or it is still working more than 2 hours after it was created, set PREV_NOTE to "The previous run session <id> ended as <status>; add an inbox item about it." Otherwise PREV_NOTE is empty.
 2. **Clean up.** From that same list, `archive_session` every session tagged `rescon:run` or `rescon:report` that is not working and was created more than 24 hours ago.
