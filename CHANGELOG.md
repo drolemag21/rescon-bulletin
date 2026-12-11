@@ -4,7 +4,11 @@ System changes only: instructions, specs, scripts, templates, workflows and poli
 
 ## Unreleased
 
-- Untimed RESCON 1–4 now repeat at their default interval through one recurring task (`RESCON recurring run`) until the level changes; RESCON 5 has no scheduled runs. The dispatcher skips the recurring firing during timed windows. Dispatcher rotation threshold lowered to ~200k tokens, with runs flagging it in the inbox; new dispatchers switch to `main` in their setup check (decision 0015).
+_Nothing yet._
+
+## 2026-12-11
+
+- Untimed RESCON 1–4 now repeat at their default interval through one recurring task (`RESCON recurring run`) until the level changes; RESCON 5 has no scheduled runs. The dispatcher skips the recurring firing during timed windows. Dispatcher rotation threshold lowered to ~200k tokens, with runs flagging it in the inbox; new dispatchers switch to `main` in their setup check (#9, decision 0015).
 
 ## 2026-11-21
 
