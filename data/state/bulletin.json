@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-12T00:29:00Z",
+  "last_update": "2026-12-12T12:28:00Z",
   "daily": {
-    "summary": "Exploited Microsoft IIS and ASP.NET flaws, led by NemesIIS, remain the main concern; Microsoft now reports an agentic attack framework in many of the attacks. Government systems were hit on several fronts: an attack took the Czech Interior Ministry's network and national services offline, NBC reported a breach of US Cyber Command networks, and Greece reported mass intrusion attempts on its digital governance ministry. Microsoft also detailed .NET espionage tools used by Russia's Secret Blizzard, and Google described the suspected China-nexus PLUME CASTLE cluster."
+    "summary": "Disruptive attacks on public services and financial systems lead the last day. Several US state unemployment portals were still down, and the Labor Department's inspector general says it is coordinating the response. Retirement manager Principal has limited customer access to accounts since a cyberattack on December 2. Earlier, an attack took Czech Interior Ministry services offline, and Microsoft detailed .NET espionage tools used by Russia's Secret Blizzard."
   },
   "weekly": {
-    "summary": "Exploited vulnerabilities in widely used infrastructure dominated the week, led by the NemesIIS ASP.NET flaw and a run of exploited network and email security products. Government systems were a recurring target, including US state unemployment portals, the State Department's overseas payment system, US Cyber Command networks, the Czech Interior Ministry and Greece's digital governance ministry. Disruptive incidents also hit Munich Re, a Paris clinic, AGCO and Woolworths. Dragos's TurnTag report, Google's PLUME CASTLE disclosure and Microsoft's Secret Blizzard analysis add detail on ICS attacks and Chinese and Russian espionage."
+    "summary": "Exploited vulnerabilities in widely used infrastructure dominated the week, led by the NemesIIS ASP.NET flaw and a run of exploited network and email security products. Government and financial systems were recurring targets, including US state unemployment portals, the State Department's overseas payment system, US Cyber Command networks, the Czech Interior Ministry and retirement manager Principal. Disruptive incidents also hit Munich Re, a Paris clinic, AGCO and Woolworths. Dragos's TurnTag report, Google's PLUME CASTLE disclosure and Microsoft's Secret Blizzard analysis add detail on ICS attacks and Chinese and Russian espionage."
   }
 }
