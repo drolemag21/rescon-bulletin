@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-12T12:28:00Z",
+  "last_update": "2026-12-13T00:26:00Z",
   "daily": {
-    "summary": "Disruptive attacks on public services and financial systems lead the last day. Several US state unemployment portals were still down, and the Labor Department's inspector general says it is coordinating the response. Retirement manager Principal has limited customer access to accounts since a cyberattack on December 2. Earlier, an attack took Czech Interior Ministry services offline, and Microsoft detailed .NET espionage tools used by Russia's Secret Blizzard."
+    "summary": "The last day was quiet, with no new items in the latest sweep over the weekend. Retirement manager Principal still limits customer account access after a December 2 cyberattack. Greece reported mass intrusion attempts against its digital governance services, and Microsoft detailed .NET espionage tools used by Russia's Secret Blizzard."
   },
   "weekly": {
-    "summary": "Exploited vulnerabilities in widely used infrastructure dominated the week, led by the NemesIIS ASP.NET flaw and a run of exploited network and email security products. Government and financial systems were recurring targets, including US state unemployment portals, the State Department's overseas payment system, US Cyber Command networks, the Czech Interior Ministry and retirement manager Principal. Disruptive incidents also hit Munich Re, a Paris clinic, AGCO and Woolworths. Dragos's TurnTag report, Google's PLUME CASTLE disclosure and Microsoft's Secret Blizzard analysis add detail on ICS attacks and Chinese and Russian espionage."
+    "summary": "Exploited vulnerabilities in widely used infrastructure led the week, including the NemesIIS ASP.NET flaw and exploited network and email security products. Government and financial systems were recurring targets, among them US state unemployment portals, the State Department's overseas payment system, the Czech Interior Ministry and Principal. Disruptive incidents also hit Munich Re, AGCO, Woolworths and a Paris clinic. Research from Dragos, Unit 42, Google and Microsoft added detail on ICS attacks on water utilities and on Chinese and Russian espionage."
   }
 }
