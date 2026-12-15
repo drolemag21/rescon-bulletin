@@ -1,7 +1,7 @@
 ---
-title: "Woolworths takes its online platforms offline after a cyberattack"
+title: "Woolworths takes its online platforms offline after a cyberattack, disrupting distribution and sales"
 date: 2026-12-11T05:27:00Z
-lastmod: 2026-12-11T05:27:00Z
+lastmod: 2026-12-15T12:26:00Z
 label: reported
 label_history:
   - { at: 2026-12-11T05:27:00Z, label: reported }
@@ -9,16 +9,17 @@ sectors: [food]
 countries: [au, nz]
 sources:
   - { name: "The Record", url: "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms", tier: "3" }
+  - { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/", tier: "3" }
 submitted_by: rescon
 significant: false
 correction: null
 discord_thread_id: null
 ---
 What
-: Australian supermarket group Woolworths found cybercriminal activity across several systems on December 4. It took down its websites, apps and rewards program, halting online grocery orders. Stores remain open.
+: Woolworths, Australia's largest supermarket chain, took its websites, apps and rewards program offline after a December cyberattack. On December 14 it told the ASX the attack disrupted distribution centre and store operations, cutting sales by about A$180 million.
 
 Who
-: Unknown. Woolworths describes the attackers as cybercriminals.
+: Unknown. A cybercriminal claims the attack and is selling alleged customer data; not verified.
 
 Status
-: There is no restoration date. Woolworths is working with the Australian Signals Directorate and other agencies.
+: There is no restoration date. Woolworths expects further losses and is working with the Australian Signals Directorate.
