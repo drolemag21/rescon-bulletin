@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-14T12:27:00Z",
+  "last_update": "2026-12-15T00:27:00Z",
   "daily": {
-    "summary": "Britain publicly blamed Russia's FSB Center 16 for a limited June cyberattack on a UK energy organization and sanctioned the unit. Researchers say NemesIIS exploitation has reached about 80 US government servers. Maryland declared a state of emergency over attacks on unemployment systems, and a presidential memo ordered a federal cybersecurity review."
+    "summary": "Britain blamed Russia's FSB Center 16 for a June attack on a UK energy organization, and the EU sanctioned Iran's IRGC unit Shahid Kaveh over refrigeration sabotage in France. The Social Security Administration cut its connections to state unemployment systems as attacks on them continued. Microsoft detailed a supply-chain attack through DEUTZ's engine-diagnostic updater, and RadNet and Mississippi's transportation department disclosed incidents."
   },
   "weekly": {
-    "summary": "Exploited vulnerabilities in widely used infrastructure led the week, above all the NemesIIS ASP.NET flaw, now reported on dozens of US government servers. Government and financial systems were recurring targets, among them US state unemployment portals, the State Department's overseas payment system, the Czech Interior Ministry and Principal. Britain's attribution of a June energy-sector attack to Russia's FSB closed the week. Research from Dragos, Unit 42, Google and Microsoft added detail on ICS attacks on water utilities and on Chinese and Russian espionage."
+    "summary": "Exploited vulnerabilities in widely used infrastructure led the week, above all the NemesIIS ASP.NET flaw, now reported on dozens of US government servers. Government and financial systems were recurring targets, among them US state unemployment portals, the State Department's overseas payment system, the Czech Interior Ministry and Principal. Britain's attribution of a June energy-sector attack to Russia's FSB and EU sanctions on an Iranian unit over refrigeration sabotage in France closed the week. Research from Dragos, Unit 42, Google and Microsoft added detail on ICS attacks on water utilities and on Chinese and Russian espionage."
   }
 }
