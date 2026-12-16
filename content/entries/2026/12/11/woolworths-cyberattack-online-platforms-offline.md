@@ -1,7 +1,7 @@
 ---
 title: "Woolworths takes its online platforms offline after a cyberattack, disrupting distribution and sales"
 date: 2026-12-11T05:27:00Z
-lastmod: 2026-12-15T12:26:00Z
+lastmod: 2026-12-16T00:27:00Z
 label: reported
 label_history:
   - { at: 2026-12-11T05:27:00Z, label: reported }
@@ -10,6 +10,7 @@ countries: [au, nz]
 sources:
   - { name: "The Record", url: "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms", tier: "3" }
   - { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/", tier: "3" }
+  - { name: "SecurityWeek (AP)", url: "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/", tier: "3" }
 submitted_by: rescon
 significant: false
 correction: null
