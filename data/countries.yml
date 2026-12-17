@@ -22,3 +22,4 @@ ch:   { name: Switzerland,    flag: "🇨🇭" }
 cz:   { name: Czech Republic, flag: "🇨🇿" }
 gr:   { name: Greece,         flag: "🇬🇷" }
 es:   { name: Spain,          flag: "🇪🇸" }
+il:   { name: Israel,         flag: "🇮🇱" }
