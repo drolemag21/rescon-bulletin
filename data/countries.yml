@@ -24,3 +24,5 @@ gr:   { name: Greece,         flag: "🇬🇷" }
 es:   { name: Spain,          flag: "🇪🇸" }
 il:   { name: Israel,         flag: "🇮🇱" }
 fi:   { name: Finland,        flag: "🇫🇮" }
+lt:   { name: Lithuania,      flag: "🇱🇹" }
+sk:   { name: Slovakia,       flag: "🇸🇰" }
