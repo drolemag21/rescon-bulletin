@@ -8,6 +8,7 @@ _Nothing yet._
 
 ## 2026-12-21
 
+- Significance: a vendor's own advisory, or a vendor-bulletin relay such as a Cyber Centre AV notice, doesn't count as the dedicated official advisory for exploited-vulnerability posts (#11, clarifies decision 0013).
 - Leaner dispatcher firings: it lists 3 sessions on run firings and archives only on the weekly report firing; runs and reports no longer message it when done; runs post the rotation alert to `#rescon-staff` as well as the inbox (#10, decision 0016).
 
 ## 2026-12-11
