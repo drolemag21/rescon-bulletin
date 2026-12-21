@@ -39,7 +39,7 @@ Check `docs/INBOX.md` and mention how many open items there are (don't list them
 
 ## New dispatcher
 
-Swaps in a fresh dispatcher session if the current one is gone or has grown large. Rotate it once it passes about 200k tokens: each firing adds roughly 40k, and with hours between firings the prompt cache has expired, so every wake-up re-writes the whole context and gets more expensive. Runs add an inbox item when it crosses 200k (`run.md` step 13).
+Swaps in a fresh dispatcher session if the current one is gone or has grown large. Rotate it once it passes about 200k tokens: with hours between firings the prompt cache has expired, so every wake-up re-writes the whole context and gets more expensive. The 11 Dec dispatcher grew about 24k per firing (two turns per firing, because runs messaged it when done, plus session listings and archive results); the leaner `dispatcher.md` aims for well under 10k, which at RESCON 4 means rotating about every week or two. Runs add an inbox item and post to `#rescon-staff` when it crosses 200k (`run.md` step 13).
 
 1. Don't do it within 10 minutes of a task firing.
 2. `create_session` with `https://github.com/drolemag21/rescon-bulletin` as `source_url`, title "RESCON dispatcher (scheduled tasks)", tags `["rescon:dispatcher"]`, and a setup-check prompt (run `git checkout -q main && git pull -q`, since new sessions start on a detached HEAD; confirm `list_sessions`/`create_session`/`archive_session` are available; no run). Read the result with `list_events`; if it fails, stop.
@@ -49,4 +49,4 @@ Swaps in a fresh dispatcher session if the current one is gone or has grown larg
 
 ## Pending decisions
 
-- **Dispatcher growth:** answered 2026-11-27: the leaner `dispatcher.md` did not stop it. The first dispatcher reached 542k tokens and cost about $2.50 per firing by 26 Nov, more than the runs it started. Rotation at ~200k, flagged by runs, is the control (decision 0015).
+- **Dispatcher growth:** the 11 Dec dispatcher reached 594k tokens and $92.66 in 10 days (about $4.40 per firing, against ~$1.80 per run). Decision 0016 trims each firing. After a week, check the 21 Dec dispatcher's `context_usage`: if it still grows more than ~10k per firing, look at removing the dispatcher (a fresh session per firing that attaches the repository itself), if the platform allows it.

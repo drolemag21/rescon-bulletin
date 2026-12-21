@@ -6,3 +6,4 @@ Triggered by the weekly task (via the dispatcher) or by the maintainer's `Source
 2. Write the report: each decision (added, not added, held for the maintainer, removed, excluded) with its full reasoning, any source requests still held for the maintainer, and source counts per tier. If nothing changed, say so in one line.
 3. Post it with `python3 scripts/rescon_discord.py staff-post -` (stdin). `#rescon-staff` is private, so reasoning can be fuller than the public log, but still no staff names or quotes in anything committed.
 4. If something needs the maintainer (a broken step, a source problem), add an item to `docs/INBOX.md` (format at the top of that file, origin `report <your session id>`) and commit only that file with a message starting `content:`. Don't fix anything else here.
+5. Finish with a short summary in your own session. Don't `send_message` to the dispatcher or any other session: every message wakes the dispatcher and grows its context.
