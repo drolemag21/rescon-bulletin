@@ -4,7 +4,7 @@ System changes only: instructions, specs, scripts, templates, workflows and poli
 
 ## Unreleased
 
-_Nothing yet._
+- Significance: a vendor's own advisory, or a vendor-bulletin relay such as a Cyber Centre AV notice, doesn't count as the dedicated official advisory for exploited-vulnerability posts (clarifies decision 0013).
 
 ## 2026-12-21
 
