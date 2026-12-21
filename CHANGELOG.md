@@ -6,6 +6,10 @@ System changes only: instructions, specs, scripts, templates, workflows and poli
 
 _Nothing yet._
 
+## 2026-12-21
+
+- Leaner dispatcher firings: it lists 3 sessions on run firings and archives only on the weekly report firing; runs and reports no longer message it when done; runs post the rotation alert to `#rescon-staff` as well as the inbox (#10, decision 0016).
+
 ## 2026-12-11
 
 - Untimed RESCON 1–4 now repeat at their default interval through one recurring task (`RESCON recurring run`) until the level changes; RESCON 5 has no scheduled runs. The dispatcher skips the recurring firing during timed windows. Dispatcher rotation threshold lowered to ~200k tokens, with runs flagging it in the inbox; new dispatchers switch to `main` in their setup check (#9, decision 0015).

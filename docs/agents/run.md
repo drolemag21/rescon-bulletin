@@ -26,8 +26,8 @@ A run is triggered by a scheduled or dispatched prompt, or by the maintainer (`U
     - For each newly significant entry: `python3 scripts/rescon_discord.py incident content/entries/…md`. This writes `discord_thread_id` into the entry, so commit and push again.
     - Held items and flagged sources: `python3 scripts/rescon_discord.py staff-post -` with the reason for each (stdin).
 12. **Mark staff input handled:** `collect --handled <message_id> …` with exactly the items this run published or held (never items it didn't look at), and `source-requests --advance`. Commit `data/state/discord.json`. A 📌 on a message older than 7 days is not seen.
-13. If a later step failed (Discord, incident post), add an inbox item and commit it. **Dispatcher size:** if your step 1 snapshot has a `parent_session_id`, call `get_session` on it; if its `context_usage.used_tokens` is over 200k, add an inbox item asking for `New dispatcher` (or update the open one with the new figure) and commit it.
-14. **Report back** with a short summary: counts, notable items, anything held, anything that failed, and the run's usage row (tokens, est. cost, model, effort).
+13. If a later step failed (Discord, incident post), add an inbox item and commit it. **Dispatcher size:** if your step 1 snapshot has a `parent_session_id`, call `get_session` on it. If its `context_usage.used_tokens` is over 200k and no `New dispatcher` inbox item is open, add one with the figure, commit it, and post one line to `#rescon-staff` with `staff-post` (e.g. "⚠️ RESCON dispatcher at 230k tokens: maintainer, please run `New dispatcher`"). If the item is already open, update its figure, and post again only when the figure has grown by 100k or more since the last figure in the item.
+14. **Report back in your own session** (your final message; don't `send_message` to the dispatcher or any other session, because every message wakes the dispatcher and grows its context) with a short summary: counts, notable items, anything held, anything that failed, and the run's usage row (tokens, est. cost, model, effort).
 
 ## Research by level
 
