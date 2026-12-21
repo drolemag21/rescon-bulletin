@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-20T12:26:35Z",
+  "last_update": "2026-12-21T00:27:00Z",
   "daily": {
-    "summary": "No new items were published in the last 24 hours, a quiet weekend stretch across government, vendor and press sources. The latest entries, from early on December 19, covered ransomware disruption at Poland's Orlen, CISA's listing of exploited Mitel MiCollab and Acronis Backup flaws, and an FBI exposure of a North Korean front company."
+    "summary": "No new items were published in the last 24 hours, a second quiet weekend window across government, vendor and press sources. Weekend coverage mostly revisited earlier entries, including the sentencing of a Russian access broker over Sector16's attacks on oil and gas SCADA systems and Mitel's eight exploited MiCollab flaws."
   },
   "weekly": {
-    "summary": "Exploited vulnerabilities in widely used infrastructure led the week: NemesIIS, tied to breaches of US government servers, two exploited vCenter flaws, IIS2Bleed, and Cisco ASA/FTD, Barracuda email gateway and Mitel MiCollab bugs, plus suspected attacks on SonicWall SMA 1000. In energy, Britain attributed a June attack to Russia's FSB, and a ransomware attack disrupted Orlen's fuel network in Central Europe. Financial, government, healthcare and retail victims recurred, among them US insurers, Alberta, Quest Diagnostics and UK breach waves. State activity included Russian and Iranian espionage warnings and North Korea's dominant share of record crypto thefts."
+    "summary": "Exploited vulnerabilities in widely used infrastructure led the week: a second exploited vCenter flaw, IIS2Bleed, and Cisco ASA/FTD, Barracuda email gateway and Mitel MiCollab bugs, plus suspected attacks on SonicWall SMA 1000. In energy, Britain attributed a June attack to Russia's FSB, and a ransomware attack disrupted Orlen's fuel network in Central Europe. Financial, government, healthcare and retail victims recurred, among them US insurers, Alberta, Quest Diagnostics and UK breach waves. State activity included Russian and Iranian espionage warnings and North Korea's dominant share of record crypto thefts."
   }
 }
