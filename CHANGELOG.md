@@ -4,7 +4,11 @@ System changes only: instructions, specs, scripts, templates, workflows and poli
 
 ## Unreleased
 
-- Leaner dispatcher firings: it lists 3 sessions on run firings and archives only on the weekly report firing; runs and reports no longer message it when done; runs post the rotation alert to `#rescon-staff` as well as the inbox (decision 0016).
+_Nothing yet._
+
+## 2026-12-21
+
+- Leaner dispatcher firings: it lists 3 sessions on run firings and archives only on the weekly report firing; runs and reports no longer message it when done; runs post the rotation alert to `#rescon-staff` as well as the inbox (#10, decision 0016).
 
 ## 2026-12-11
 
