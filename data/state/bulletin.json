@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-21T12:27:00Z",
+  "last_update": "2026-12-22T00:26:00Z",
   "daily": {
-    "summary": "Two new items in the last 24 hours, both rated reported and neither significant. A critical Keycloak login bypass with public exploit code is suspected in attacks, though exploitation is unconfirmed and it is not on CISA's KEV list. Eurostar disclosed theft of customer data through a supplier app, with no reported effect on train services."
+    "summary": "Three items in the last 24 hours, all rated reported and none significant. Okta described a suspected China-aligned operator using the ARTEX AI framework against US chipmakers, federal organizations and media, with low-confidence attribution. A critical Keycloak login bypass with public exploit code is suspected in attacks but unconfirmed, and Eurostar disclosed theft of customer data through a supplier app."
   },
   "weekly": {
-    "summary": "Exploited vulnerabilities in widely used infrastructure led the week: a second exploited vCenter flaw, IIS2Bleed, and Cisco ASA/FTD, Barracuda email gateway and Mitel MiCollab bugs, plus suspected attacks on SonicWall SMA 1000 and Keycloak. In energy, Britain attributed a June attack to Russia's FSB, and a ransomware attack disrupted Orlen's fuel network in Central Europe. Financial, government, healthcare, retail and transport victims recurred, among them US insurers, Alberta, Quest Diagnostics, UK breach waves and Eurostar. State activity included Russian and Iranian espionage warnings and North Korea's dominant share of record crypto thefts."
+    "summary": "Exploited vulnerabilities in widely used infrastructure led the week: a second exploited vCenter flaw, IIS2Bleed, and Cisco ASA/FTD, Barracuda email gateway and Mitel MiCollab bugs, plus suspected attacks on SonicWall SMA 1000 and Keycloak. In energy, Britain attributed a June attack to Russia's FSB, and a ransomware attack disrupted Orlen's fuel network in Central Europe. Financial, government, healthcare, retail and transport victims recurred, among them US insurers, Alberta, Quest Diagnostics, UK breach waves and Eurostar. State activity included Russian and Iranian espionage warnings, a suspected China-aligned ARTEX campaign against US chipmakers and agencies, and North Korea's dominant share of record crypto thefts."
   }
 }
