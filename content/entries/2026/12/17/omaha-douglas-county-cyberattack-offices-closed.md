@@ -1,7 +1,7 @@
 ---
-title: "Cyberattack shuts Omaha and Douglas County offices and disrupts police back-end systems"
+title: "Ransomware attack shuts Omaha and Douglas County offices; officials confirm data theft and extortion"
 date: 2026-12-17T00:26:00Z
-lastmod: 2026-12-17T00:26:00Z
+lastmod: 2026-12-24T00:26:00Z
 label: reported
 label_history:
   - { at: 2026-12-17T00:26:00Z, label: reported }
@@ -10,16 +10,17 @@ countries: [us]
 sources:
   - { name: "The Record", url: "https://therecord.media/omaha-and-county-offices-closed-cyberattack", tier: "3" }
   - { name: "WOWT", url: "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/", tier: "3" }
+  - { name: "The Record (Dec 23)", url: "https://therecord.media/omaha-cyberattack-ransomware-nebraska", tier: "3" }
 submitted_by: rescon
 significant: false
 correction: null
 discord_thread_id: null
 ---
 What
-: A cyberattack that began December 13 took down phones and networks for Omaha and Douglas County, Nebraska. Health, veterans and assistance offices closed and jurors were sent home. Police are booking suspects on paper, officials said.
+: A ransomware attack from December 13 took down Omaha and Douglas County phone, network and police systems in Nebraska. On December 23 the mayor and county board chair confirmed extortion and data theft, according to The Record.
 
 Who
-: Unknown. Officials call it an active criminal investigation and have not described the attack.
+: Claimed by the INC ransomware gang, which threatened a leak in six days; not verified. Officials have not named the attackers.
 
 Status
-: Emergency services still run. Officials say restoration may take days or weeks.
+: Offices have reopened with limited services. The FBI is assisting, and forensic work on what data was taken continues.
