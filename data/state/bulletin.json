@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-26T12:27:00Z",
+  "last_update": "2026-12-27T00:30:00Z",
   "daily": {
-    "summary": "A quiet holiday window: no new items since the last update, and the 24-hour window holds one reported item, not significant. Google researchers found a backdoor planted a year ago in Debian's Anacron package, also shipped in Ubuntu 26.10 and Kali Linux, that grants local root. It has been removed and there is no sign yet that it was used. PaperCut's patches for exploited NG and MF print server flaws are due December 28."
+    "summary": "One new reported item in the 24-hour window, not significant. Florida hospital system Orlando Health has run on paper since taking IT systems offline on December 20, and now attributes the attack to the ARTEX AI framework; it says the intrusion is contained. Google found a year-old backdoor in Debian's Anacron package, since removed. PaperCut's patches for exploited print server flaws are due December 28."
   },
   "weekly": {
-    "summary": "AI-assisted intrusions shaped the week: Ivanti took its ITSM cloud offline, and Okta, Hunt.io and SOCRadar described ARTEX and other AI-agent campaigns against US government bodies, chipmakers and defense suppliers, with Okta linking one operator to China. Exploited flaws in ServiceNow AI Platform and Keycloak were reported, plus vendor-confirmed zero-day attacks on PaperCut print servers, and a year-old supply-chain backdoor surfaced in Debian's Anacron package. Disruptions hit AdvancedMD, Cegid and Australian federal online services, which agencies paused over the holidays. Breaches were reported at the US Postal Service, Voya, Fidelity International, Sompo Japan and Eurostar."
+    "summary": "AI-assisted intrusions shaped the week: Ivanti took its ITSM cloud offline, Orlando Health hospitals moved to paper records after an ARTEX-linked attack, and Okta, Hunt.io and SOCRadar described ARTEX and other AI-agent campaigns against US government bodies, chipmakers and defense suppliers, with Okta linking one operator to China. Exploited flaws in ServiceNow AI Platform and Keycloak were reported, plus vendor-confirmed zero-day attacks on PaperCut print servers, and a year-old supply-chain backdoor surfaced in Debian's Anacron package. Disruptions also hit AdvancedMD, Cegid and Australian federal online services, and breaches were reported at the US Postal Service, Voya, Fidelity International, Sompo Japan and Eurostar."
   }
 }
