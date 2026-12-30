@@ -1,7 +1,7 @@
 ---
 title: "Attacks hit unemployment systems in at least 17 US states; several portals offline"
 date: 2026-12-11T05:27:00Z
-lastmod: 2026-12-24T00:26:00Z
+lastmod: 2026-12-30T00:27:00Z
 label: reported
 label_history:
   - { at: 2026-12-11T05:27:00Z, label: reported }
@@ -14,6 +14,7 @@ sources:
   - { name: "SecurityWeek (AP, Dec 14)", url: "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/", tier: "3" }
   - { name: "The Record (SSA, Dec 14)", url: "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment", tier: "3" }
   - { name: "The Record (Kansas, Dec 23)", url: "https://therecord.media/omaha-cyberattack-ransomware-nebraska", tier: "3" }
+  - { name: "The Record (Wyoming, Dec 29)", url: "https://therecord.media/wyoming-state-government-cyberattacks", tier: "3" }
 submitted_by: rescon
 significant: false
 correction: null
@@ -26,4 +27,4 @@ Who
 : Unknown. The Labor Department has opened a criminal investigation, according to The Washington Post.
 
 Status
-: Maryland, Missouri and Kansas have declared emergencies. Kansas says claimants' data, including Social Security numbers, was stolen, and its order puts affected states at over 30. A federal cybersecurity review was ordered.
+: Maryland, Missouri, Kansas and Wyoming have declared emergencies. Kansas says claimants' Social Security numbers were stolen, and its order puts affected states at over 30. A federal cybersecurity review was ordered.
