@@ -16,7 +16,7 @@ guidance: { name: "USG follow-up joint statement on post-quantum cryptography", 
 submitted_by: rescon
 significant: true
 correction: null
-discord_thread_id: null
+discord_thread_id: "1587991447301398649"
 ---
 What
 : On December 30, NSA, CISA, NIST, ODNI and ONCD jointly named four public-key algorithm families to migrate away from. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography should be mitigated immediately.
