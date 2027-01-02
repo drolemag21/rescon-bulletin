@@ -1,7 +1,7 @@
 {
-  "last_update": "2027-01-02T00:27:00Z",
+  "last_update": "2027-01-02T12:40:00Z",
   "daily": {
-    "summary": "No new items in the last 24 hours, a quiet New Year's period with no new advisories from US or allied agencies and no CISA KEV additions since 31 December. Michelin disclosed a cybersecurity incident affecting part of its IT systems on 1 January, but no source could be read directly from the session, so it is not yet published. The Virginia, France and European bank disruptions from the previous day remain reported and under watch."
+    "summary": "No new items in the last 24 hours. US and allied agencies published no new advisories, and CISA has added nothing to its exploited-vulnerabilities catalog since 31 December. Michelin's disclosed incident is still unpublished because no source can be read from the session. The Virginia and France government disruptions and the European bank outages remain reported and under watch."
   },
   "weekly": {
     "summary": "Attacks on public bodies dominated the week: Wyoming and Virginia declared state emergencies, France shut its tax website, Rhode Island suspended court dates, and Krakow's city hall, Slovakia's Government Office and Japan's My Number Portal were disrupted. At least 18 European banks curtailed online services and Orlando Health stayed on paper records after an ARTEX-linked attack. US agencies jointly urged faster replacement of four encryption algorithm families. Breaches hit Citrix, Google's Gemini testing environment, Red Hat's Ansible Galaxy, Phoenix Contact, Rogers, Vodafone UK and Oscar Health, and exploited flaws were listed in Trellix HX, VMware vCenter, PaperCut, HaloPSA and CAREL supervisors."
